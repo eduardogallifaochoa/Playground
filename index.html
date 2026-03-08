@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Montgomery Pulse</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="appShell" class="app-shell" aria-busy="false">
+    <header class="hero">
+      <p class="eyebrow">Civic Access / City Services MVP</p>
+      <h1>Montgomery Pulse</h1>
+      <p class="hero-copy">
+        A simple civic dashboard that turns city services data into clear, plain-language insights for Montgomery residents.
+      </p>
+    </header>
+
+    <section class="panel problem-panel">
+      <h2>The Problem</h2>
+      <p>
+        Montgomery publishes valuable city data, but raw tables can be hard to interpret quickly.
+        This MVP highlights what matters most in service requests and sanitation operations in a format people can scan in seconds.
+      </p>
+    </section>
+
+    <section class="panel selector-panel">
+      <h2>Dataset Selector</h2>
+      <label for="datasetSelector">Choose a city services dataset</label>
+      <select id="datasetSelector" aria-label="Dataset selector"></select>
+      <p id="datasetDescription" class="dataset-description"></p>
+      <p id="sourceNote" class="source-note"></p>
+    </section>
+
+    <section class="panel summary-panel">
+      <h2>Plain-Language Summary</h2>
+      <p id="summaryText"></p>
+    </section>
+
+    <section class="panel insight-panel">
+      <h2>Insight Cards</h2>
+      <div id="insightCards" class="card-grid"></div>
+    </section>
+
+    <section class="panel ask-panel">
+      <h2>Ask Montgomery</h2>
+      <p class="helper-text">Use a quick prompt or ask a short question about the selected dataset.</p>
+      <div class="prompt-row" id="promptRow">
+        <button type="button" class="prompt-btn" data-question="What are the main concerns in this dataset?">Main concerns</button>
+        <button type="button" class="prompt-btn" data-question="Are service delays getting better or worse?">Service delays</button>
+        <button type="button" class="prompt-btn" data-question="What should city leaders focus on next?">Leader focus</button>
+      </div>
+      <form id="askForm" class="ask-form">
+        <label for="askInput">Your question</label>
+        <input id="askInput" name="askInput" type="text" placeholder="Example: What changed most this period?">
+        <button type="submit">Get answer</button>
+      </form>
+      <div id="askResponse" class="ask-response" aria-live="polite" aria-atomic="true"></div>
+    </section>
+
+    <section class="panel why-panel">
+      <h2>Why This Matters</h2>
+      <p id="whyText"></p>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

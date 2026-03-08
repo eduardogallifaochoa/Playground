@@ -1,0 +1,51 @@
+{
+  "id": "sanitation_operations",
+  "title": "Sanitation Service Operations",
+  "category": "City Services",
+  "description": "Weekly sanitation operations performance for routes and pickups in Montgomery.",
+  "period": "2025-W45 to W48",
+  "provenance": {
+    "derivedFrom": "Montgomery sanitation and city services reporting patterns.",
+    "sourceStatus": "Partially derived + fallback sample for demo continuity",
+    "fallbackUsed": true,
+    "notes": "Structure mirrors common municipal operations reporting. Values are conservative sample metrics to keep the prototype deterministic."
+  },
+  "records": [
+    {
+      "week": "2025-W45",
+      "routes_scheduled": 420,
+      "routes_completed": 402,
+      "missed_pickups": 64,
+      "avg_route_delay_hours": 1.2,
+      "resident_complaints": 39,
+      "most_affected_service": "Recycling"
+    },
+    {
+      "week": "2025-W46",
+      "routes_scheduled": 420,
+      "routes_completed": 398,
+      "missed_pickups": 71,
+      "avg_route_delay_hours": 1.5,
+      "resident_complaints": 45,
+      "most_affected_service": "Bulk Waste"
+    },
+    {
+      "week": "2025-W47",
+      "routes_scheduled": 420,
+      "routes_completed": 392,
+      "missed_pickups": 78,
+      "avg_route_delay_hours": 1.7,
+      "resident_complaints": 50,
+      "most_affected_service": "Recycling"
+    },
+    {
+      "week": "2025-W48",
+      "routes_scheduled": 420,
+      "routes_completed": 407,
+      "missed_pickups": 56,
+      "avg_route_delay_hours": 1.0,
+      "resident_complaints": 34,
+      "most_affected_service": "Yard Waste"
+    }
+  ]
+}

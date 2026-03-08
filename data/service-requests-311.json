@@ -1,0 +1,42 @@
+{
+  "id": "service_requests_311",
+  "title": "311 Service Requests",
+  "category": "City Services",
+  "description": "Monthly service request activity for common municipal issues in Montgomery.",
+  "period": "2025-Q4",
+  "provenance": {
+    "derivedFrom": "Montgomery open data themes and common 311 issue categories.",
+    "sourceStatus": "Partially derived + fallback sample for demo continuity",
+    "fallbackUsed": true,
+    "notes": "Field names and issue mix follow Montgomery-style service categories. Counts are normalized sample values for stable demo behavior."
+  },
+  "records": [
+    {
+      "month": "2025-10",
+      "total_requests": 1260,
+      "closed_requests": 1115,
+      "avg_resolution_days": 4.8,
+      "high_priority_requests": 185,
+      "top_issue_type": "Missed Trash Pickup",
+      "oldest_open_request_days": 19
+    },
+    {
+      "month": "2025-11",
+      "total_requests": 1338,
+      "closed_requests": 1150,
+      "avg_resolution_days": 5.3,
+      "high_priority_requests": 214,
+      "top_issue_type": "Streetlight Outage",
+      "oldest_open_request_days": 22
+    },
+    {
+      "month": "2025-12",
+      "total_requests": 1395,
+      "closed_requests": 1164,
+      "avg_resolution_days": 5.9,
+      "high_priority_requests": 238,
+      "top_issue_type": "Missed Trash Pickup",
+      "oldest_open_request_days": 27
+    }
+  ]
+}
