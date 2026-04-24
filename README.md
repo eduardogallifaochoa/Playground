@@ -3,6 +3,12 @@
 ## One-line pitch
 Montgomery Pulse is a civic-access web prototype that turns city services data into clear, plain-language insights for residents and local stakeholders.
 
+## Hackathon context
+Built as a project for the Gen AI Hackathon 2026.
+
+## Demo video
+https://youtu.be/hgIkGnhKjbQ
+
 ## Challenge fit
 - Civic Access / City Services
 - Uses Montgomery-style open data structures
